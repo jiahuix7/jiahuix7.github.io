@@ -209,11 +209,11 @@ body.open header{background:linear-gradient(to bottom,var(--bg) 0,var(--bg) calc
 <canvas id="fabric" aria-hidden="true"></canvas>
 <canvas id="stage" aria-label="A red thread lowers one round picture at a time over a background that bends around the cursor. Click the picture to open it."></canvas>
 <img id="me" src="img/cutout-edge.webp" width="819" height="1100" alt="Jiahui Xie holding a small brown poodle" decoding="async" draggable="false">
-<button id="tag" hidden tabindex="-1" aria-hidden="true">Cosmic rays</button>
+<button id="tag" hidden tabindex="-1" aria-hidden="true">Fermi Bubble</button>
 
 <div class="under">
   <p class="intro">I study physics at Caltech, with a focus on cosmology and high&#8209;energy astrophysics.</p>
-  <p class="now"><span class="cta" id="cta">Every thread carries a project. Pull one, or click it, to learn more.</span><span id="nowT">On the thread: <button id="nowBtn">Cosmic rays</button> · next: <button id="nextBtn">Cosmic dawn</button></span></p>
+  <p class="now"><span class="cta" id="cta">Every thread carries a project. Pull one, or click it, to learn more.</span><span id="nowT">On the thread: <button id="nowBtn">Fermi Bubble</button> · next: <button id="nextBtn">LUMINA</button></span></p>
 </div>
 <button class="contact" id="nContact">Contact</button>
 <div class="social" id="social"><a href="mailto:jxie2@caltech.edu" aria-label="Email jxie2@caltech.edu" title="jxie2@caltech.edu"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M3.8 7.2 12 13l8.2-5.8"/></svg></a><a href="https://github.com/jiahuix7" target="_blank" rel="noopener" aria-label="GitHub, jiahuix7" title="GitHub"><svg viewBox="0 0 16 16" aria-hidden="true" class="gh"><path d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg></a></div>
@@ -252,37 +252,37 @@ body.open header{background:linear-gradient(to bottom,var(--bg) 0,var(--bg) calc
 <script>
 {
 const P=[
- {key:'Cosmic rays',kind:'Research',art:'plain',kicker:'Research · Caltech · with Isabel Sands and Phil Hopkins · 2025 to now',
+ {key:'Fermi Bubble',kind:'Research',art:'plain',kicker:'Research · Caltech · with Isabel Sands and Phil Hopkins · 2025 to now',
   text:'Using FIRE simulations to study gamma-ray emission and cosmic-ray bubbles in small galaxies. The question is whether structures like the Fermi bubbles in the Milky Way also form in galaxies the size of the Large Magellanic Cloud.',
   pic:'The picture: NASA\u2019s illustration of the Fermi bubbles, two lobes of gamma rays above and below the center of the Milky Way, found in Fermi telescope data in 2010.',
   fig:'img/fig-fermi-bubbles.webp',figTitle:'Fermi discovers giant gamma-ray bubbles in the Milky Way (2010)',credit:'NASA/Goddard Space Flight Center Scientific Visualization Studio',src:'https://images.nasa.gov/details/GSFC_20171208_Archive_e001981',srcName:'NASA Image and Video Library',
-  zh:{key:'宇宙线',kicker:'科研 · 加州理工学院 · 与 Isabel Sands、Phil Hopkins 合作 · 2025 年至今',
+  zh:{key:'费米泡',kicker:'科研 · 加州理工学院 · 与 Isabel Sands、Phil Hopkins 合作 · 2025 年至今',
    text:'用 FIRE 模拟研究小质量星系中的伽马射线辐射和宇宙线泡。想弄清楚的是：像银河系费米泡这样的结构，在大麦哲伦云这么大的星系里是否也会形成。',
    pic:'图：NASA 绘制的费米泡示意图。这两团伽马射线结构位于银河系中心上下两侧，2010 年在费米望远镜的数据中被发现。',
    figTitle:'费米望远镜发现银河系中的巨型伽马射线泡（2010）',srcName:'NASA 图像与视频库'}},
- {key:'Cosmic dawn',kind:'Research',art:'plain',kicker:'Research · Harvard CfA · with Lars Hernquist, Xuejian Shen and Oliver Zier · 2026 to now',
+ {key:'LUMINA',kind:'Research',art:'plain',kicker:'Research · Harvard CfA · with Lars Hernquist, Xuejian Shen and Oliver Zier · 2026 to now',
   text:'Comparing how counts of bright early galaxies vary across simulated fields of sky in LUMINA, to help tell apart explanations for the bright galaxies JWST sees at cosmic dawn.',
   pic:'The picture: Webb\u2019s First Deep Field. Thousands of galaxies lie behind the cluster SMACS 0723, and its gravity stretches some of them into arcs.',
   fig:'img/fig-webb-deep-field.webp',figTitle:'Webb\u2019s First Deep Field, galaxy cluster SMACS 0723 (2022)',credit:'NASA, ESA, CSA, STScI',src:'https://images.nasa.gov/details/webb_first_deep_field',srcName:'NASA Image and Video Library',
-  zh:{key:'宇宙黎明',kicker:'科研 · 哈佛-史密森天体物理中心 · 与 Lars Hernquist、Xuejian Shen、Oliver Zier 合作 · 2026 年至今',
+  zh:{key:'LUMINA',kicker:'科研 · 哈佛-史密森天体物理中心 · 与 Lars Hernquist、Xuejian Shen、Oliver Zier 合作 · 2026 年至今',
    text:'在 LUMINA 模拟中比较明亮早期星系的数目在不同天区之间如何涨落，帮助区分 JWST 在宇宙黎明所见亮星系的几种解释。',
    pic:'图：JWST 的第一张深场图像。星系团 SMACS 0723 背后有成千上万个星系，星系团的引力把其中一些拉伸成了弧。',
    figTitle:'JWST 第一张深场图像：星系团 SMACS 0723（2022）',srcName:'NASA 图像与视频库'}},
- {key:'Poems and drawings',kind:'Creative',art:'plain',kicker:'Creative',
-  text:'Poems, drawings and photographs. They hang from the same thread as my research, one at a time.',
+ {key:'Creative work',kind:'Creative',art:'plain',kicker:'',
+  text:'',
   pic:'The picture: Crow on a Bamboo Branch, ink and colour on silk by the Japanese painter Kawanabe Ky\u014dsai, about 1887.',
   fig:'img/fig-crow-bamboo.webp',figTitle:'Crow on a Bamboo Branch (\u7af9\u306b\u9d09\u56f3), about 1887, ink and colour on silk',credit:'Kawanabe Ky\u014dsai (1831\u20131889)',src:'https://www.metmuseum.org/art/collection/search/54618',srcName:'The Metropolitan Museum of Art',
-  zh:{key:'诗与画',kicker:'创作',
-   text:'诗、画和照片。它们和我的科研项目挂在同一根线上，一次一件。',
+  zh:{key:'创作',kicker:'',
+   text:'',
    pic:'图：日本画家河锅晓斋的《竹与鸦》，绢本设色，约 1887 年。',
    figTitle:'《竹与鸦》（竹に鴉図），约 1887 年，绢本设色',credit:'河锅晓斋（1831–1889）',srcName:'大都会艺术博物馆'}},
- {key:'Radio bursts',kind:'Research',art:'plain',kicker:'Research · Virginia Tech and SUNY Old Westbury · 2022 to 2024',
+ {key:'FRB',kind:'Research',art:'plain',kicker:'Research · Virginia Tech and SUNY Old Westbury · 2022 to 2024',
   text:'Searching Long Wavelength Array data for short-lived radio signals, such as fast radio bursts and giant pulses from the Crab Pulsar.',
   pic:'The picture: the Lorimer burst, the first fast radio burst ever found, in Parkes telescope data from 2001. It arrives later at lower frequencies, because free electrons along the way slow lower-frequency radio waves more.',
   fig:'img/fig-lorimer-burst-2.webp',full:'img/fig-lorimer-burst-full-2.webp',fullW:1000,fullH:775,
   fullAlt:'Figure of the Lorimer burst. At the top, brightness against time. Below, radio frequency from about 1230 to 1520 MHz against time: the burst sweeps to later times at lower frequencies.',
   figTitle:'The Lorimer burst (FRB 010724), the first fast radio burst found, recorded by the Parkes telescope in 2001',credit:'Adapted from Petroff, Hessels & Lorimer 2019, Figure 1, CC BY 4.0',src:'https://link.springer.com/article/10.1007/s00159-019-0116-6',srcName:'Astronomy and Astrophysics Review 27, 4',
-  zh:{key:'射电暴',kicker:'科研 · 弗吉尼亚理工大学、纽约州立大学 Old Westbury 分校 · 2022–2024 年',
+  zh:{key:'FRB',kicker:'科研 · 弗吉尼亚理工大学、纽约州立大学 Old Westbury 分校 · 2022–2024 年',
    text:'在长波阵列（LWA）的数据中搜寻短暂的射电信号，比如快速射电暴和蟹状星云脉冲星的巨脉冲。',
    pic:'图：Lorimer 暴（FRB 010724），第一个被发现的快速射电暴，数据来自 Parkes 望远镜 2001 年的观测。频率越低，信号到得越晚，这是沿途自由电子造成的色散延迟。',
    fullAlt:'Lorimer 暴的图。上方是流量随时间的变化；下方是约 1230–1520 MHz 的频率随时间的分布，暴在低频处到达得更晚。',
@@ -994,9 +994,9 @@ const STR={
   crDraw:'Drawings and photographs',crWrite:'Writing',poemTitle:'Poem title',ph:'Placeholder',
   cv:'CV',cvUpd:'Updated November 2026.',cvAlt1:'CV, page 1 of 2',cvAlt2:'CV, page 2 of 2',cvNote:'',cvPdf:'Download PDF',
   th:'Thoughts',thIntro:'Short notes and essays, newest first.',thItems:['Title of a note','Title of an essay','Title of a note'],thDates:['December 2026','November 2026','October 2026'],
-  cred:'Credits',pics:'Pictures',portrait:'Portrait: the photographer\u2019s name goes here.',design:'Design',designBy:'Designed by Jiahui Xie with Claude Opus.',
+  cred:'Credits',pics:'Image credit',design:'Design',designBy:'Designed by Jiahui Xie and implemented by Claude Opus.',
   type:'Type',typeL:'Libre Baskerville by Impallari Type and Inter by Rasmus Andersson. Chinese text is set in Noto Serif SC and Noto Sans SC.',
-  insp:'Inspiration',inspL:'The pleated cloth follows Issey Miyake\u2019s Pleats Please, and the radiating stars follow the drawings of Guo Fengyi.',
+  insp:'Website design',inspL:[['Pleats background design: 2000s vintage Issey Miyake Pleats Please top'],['Radiating star patterns: artwork by the artist ','Guo Fengyi 郭凤怡','https://gladstonegallery.com/artist/guo-fengyi/',''],['Website interactive concept: artist ','Gizem Akdağ','https://gizemakdag.com/#/','']],
   contact:'Contact',email:'Email',langBtn:'中文',blank:'Your drawing\nor poem',blankW:'Drawing or\nphotograph',
   stage:'A red thread lowers one round picture at a time over a background that bends around the cursor. Click the picture to open it.',meAlt:'Jiahui Xie holding a small brown poodle',
   sep:': ',stop:'. ',end:'.',sp:' '},
@@ -1008,9 +1008,9 @@ const STR={
   crDraw:'画与照片',crWrite:'文字',poemTitle:'诗题',ph:'待补',
   cv:'简历',cvUpd:'2026 年 11 月更新（英文版）。',cvAlt1:'简历第 1 页，共 2 页',cvAlt2:'简历第 2 页，共 2 页',cvNote:'',cvPdf:'下载 PDF',
   th:'随想',thIntro:'短文与随笔，最新的在前。',thItems:['一篇短文的标题','一篇随笔的标题','一篇短文的标题'],thDates:['2026 年 12 月','2026 年 11 月','2026 年 10 月'],
-  cred:'致谢',pics:'图片',portrait:'肖像：摄影师姓名待补。',design:'设计',designBy:'由谢嘉慧与 Claude Opus 设计。',
+  cred:'致谢',pics:'图片来源',design:'设计',designBy:'由谢嘉慧设计，Claude Opus 实现。',
   type:'字体',typeL:'英文用 Impallari Type 的 Libre Baskerville 和 Rasmus Andersson 的 Inter，中文用思源宋体和思源黑体（Noto Serif SC、Noto Sans SC）。',
-  insp:'灵感',inspL:'布面的褶皱参考了三宅一生的 Pleats Please，放射状的星星参考了郭凤怡的画。',
+  insp:'网站设计',inspL:[['褶皱背景：2000 年代的三宅一生 Pleats Please 古着上衣'],['放射状星形图案：艺术家','郭凤怡','https://gladstonegallery.com/zh/artist/guo-fengyi/','的作品'],['网站互动概念：艺术家 ','Gizem Akdağ','https://gizemakdag.com/#/','']],
   contact:'联系方式',email:'邮箱',langBtn:'English',blank:'你的画\n或诗',blankW:'一幅画\n或照片',
   stage:'一根红线一次垂下一张圆形图片，背景会随光标弯曲。点击图片即可打开。',meAlt:'谢嘉慧抱着一只棕色小贵宾犬',
   sep:'：',stop:'。',end:'。',sp:''}};
@@ -1029,17 +1029,15 @@ function openPanel(html){inner.innerHTML=html+'<p class="pfoot">'+esc(TEL.legal?
  const b=inner.querySelector('button');b&&b.focus({preventScroll:true})}
 const BK=()=>'<button class="link" data-a="back">'+esc(say('back'))+'</button>';
 function showProject(i){view='p'+i;pi=i;label();const p=P[i],n=(i+1)%P.length,cr=p.kind==='Creative';
- openPanel('<div class="top"><img class="disc" src="'+artURL[i]+'" alt=""><div><p class="kicker">'+esc(pget(p,'kicker'))+'</p><h1>'+esc(pname(i))+'</h1></div></div><div class="body"><p>'+esc(pget(p,'text'))+'</p>'+'</div>'+(p.full?'<figure class="full"><img src="'+p.full+'" width="'+p.fullW+'" height="'+p.fullH+'" alt="'+esc(pget(p,'fullAlt'))+'" loading="lazy"></figure>':'')+'<p class="pic">'+esc(pget(p,'pic'))+(p.fig?say('sp')+esc(say('img'))+esc(pget(p,'credit'))+esc(say('end')):'')+'</p><div class="row">'+BK()+'<button class="link" data-a="p'+n+'">'+esc(say('next'))+esc(pname(n))+' \u2192</button>'+'<button class="link" data-a="idx">'+esc(say('allP'))+'</button>'+'</div>')}
-function showIndex(){view='idx';const zh=lang==='zh';openPanel('<h1>'+esc(say('projects'))+'</h1><ul class="idx">'+P.map((p,i)=>{const t=pget(p,'text'),f=zh?t.split('\u3002')[0]+'\u3002':t.split('. ')[0].replace(/\.$/,'')+'.';return'<li><img src="'+artURL[i]+'" alt=""><div><button data-a="p'+i+'">'+esc(pname(i))+'</button><p>'+esc(f)+'</p></div></li>'}).join('')+'</ul><div class="row">'+BK()+'<button class="link" data-a="cv">'+esc(say('cvLink'))+'</button></div>')}
+ openPanel('<div class="top"><img class="disc" src="'+artURL[i]+'" alt=""><div>'+(pget(p,'kicker')?'<p class="kicker">'+esc(pget(p,'kicker'))+'</p>':'')+'<h1>'+esc(pname(i))+'</h1></div></div><div class="body">'+(pget(p,'text')?'<p>'+esc(pget(p,'text'))+'</p>':'')+'</div>'+(p.full?'<figure class="full"><img src="'+p.full+'" width="'+p.fullW+'" height="'+p.fullH+'" alt="'+esc(pget(p,'fullAlt'))+'" loading="lazy"></figure>':'')+'<p class="pic">'+esc(pget(p,'pic'))+(p.fig?say('sp')+esc(say('img'))+esc(pget(p,'credit'))+esc(say('end')):'')+'</p><div class="row">'+BK()+'<button class="link" data-a="p'+n+'">'+esc(say('next'))+esc(pname(n))+' \u2192</button>'+'<button class="link" data-a="idx">'+esc(say('allP'))+'</button>'+'</div>')}
+function showIndex(){view='idx';const zh=lang==='zh';openPanel('<h1>'+esc(say('projects'))+'</h1><ul class="idx">'+P.map((p,i)=>{const t=pget(p,'text'),f=!t?'':zh?t.split('\u3002')[0]+'\u3002':t.split('. ')[0].replace(/\.$/,'')+'.';return'<li><img src="'+artURL[i]+'" alt=""><div><button data-a="p'+i+'">'+esc(pname(i))+'</button>'+(f?'<p>'+esc(f)+'</p>':'')+'</div></li>'}).join('')+'</ul><div class="row">'+BK()+'<button class="link" data-a="cv">'+esc(say('cvLink'))+'</button></div>')}
 function showCreative(){view='cr';const ph=esc(say('ph'));openPanel('<h1>'+esc(say('cr'))+'</h1><div class="body"><p>'+esc(say('crIntro'))+'</p></div><h2>'+esc(say('crDraw'))+'</h2><div class="works">'+extraURL.map((u,i)=>'<figure><img src="'+u+'" alt=""><figcaption>'+ph+' '+(i+1)+'</figcaption></figure>').join('')+'</div><h2>'+esc(say('crWrite'))+'</h2><ul class="poems"><li>'+esc(say('poemTitle'))+'<span>'+ph+'</span></li><li>'+esc(say('poemTitle'))+'<span>'+ph+'</span></li></ul><div class="row">'+BK()+'</div>')}
 function showCV(){view='cv';openPanel('<h1>'+esc(say('cv'))+'</h1><div class="body"><p>'+esc(say('cvUpd'))+' <a class="pdf" href="assets/pdf/J.Xie_Resume_CV.pdf" target="_blank" rel="noopener">'+esc(say('cvPdf'))+'</a></p></div><div class="cvp"><img src="img/cv-1.webp" alt="'+esc(say('cvAlt1'))+'" width="1445" height="1870"><img src="img/cv-2.webp" alt="'+esc(say('cvAlt2'))+'" width="1445" height="1870" loading="lazy"></div><div class="row">'+BK()+'<button class="link" data-a="idx">'+esc(say('allP'))+'</button></div>')}
 function showAbout(){view='ab';openPanel('<div class="top"><img class="portrait" src="img/cutout-edge.webp" alt="'+esc(say('portraitAlt'))+'"><div><h1>'+esc(say('about'))+'</h1></div></div><div class="body"><p>'+esc(TEL.intro?TEL.intro.textContent:'')+'</p></div><div class="row">'+BK()+'<button class="link" data-a="idx">'+esc(say('projects'))+'</button><button class="link" data-a="cv">'+esc(say('cvLink'))+'</button></div>')}
 function showThoughts(){view='th';const it=say('thItems'),dt=say('thDates');openPanel('<h1>'+esc(say('th'))+'</h1><div class="body"><p>'+esc(say('thIntro'))+'</p></div><ul class="poems">'+it.map((t,i)=>'<li>'+esc(t)+'<span>'+esc(say('ph'))+' \u00b7 '+esc(dt[i])+'</span></li>').join('')+'</ul><div class="row">'+BK()+'</div>')}
 function showCredits(){view='cred';openPanel('<h1>'+esc(say('cred'))+'</h1><div class="body"><p>'+esc(TEL.legal?TEL.legal.textContent:'')+'</p></div>'+
  '<h2>'+esc(say('pics'))+'</h2><ul class="cred">'+P.filter(p=>p.fig).map(p=>'<li>'+esc(pget(p,'key'))+esc(say('sep'))+esc(pget(p,'figTitle'))+esc(say('stop'))+esc(pget(p,'credit'))+esc(say('stop'))+'<a href="'+esc(p.src)+'" target="_blank" rel="noopener">'+esc(pget(p,'srcName'))+'</a>'+esc(say('end'))+'</li>').join('')+'</ul>'+
- '<h2>'+esc(say('design'))+'</h2><ul class="cred"><li>'+esc(say('designBy'))+'</li></ul>'+
- '<h2>'+esc(say('type'))+'</h2><ul class="cred"><li>'+esc(say('typeL'))+'</li></ul>'+
- '<h2>'+esc(say('insp'))+'</h2><ul class="cred"><li>'+esc(say('inspL'))+'</li></ul>'+
+ '<h2>'+esc(say('insp'))+'</h2><ul class="cred">'+say('inspL').map(t=>'<li>'+esc(t[0])+(t[2]?'<a href="'+esc(t[2])+'" target="_blank" rel="noopener">'+esc(t[1])+'</a>'+esc(t[3]):'')+esc(say('end'))+'</li>').join('')+'<li>'+esc(say('type'))+esc(say('sep'))+esc(say('typeL'))+'</li><li>'+esc(say('designBy'))+'</li></ul>'+
  '<div class="row">'+BK()+'</div>')}
 function showContact(){view='c';openPanel('<h1>'+esc(say('contact'))+'</h1><ul class="clinks">'+'<li><a href="mailto:jxie2@caltech.edu"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"3\" y=\"5.5\" width=\"18\" height=\"13\" rx=\"2\"/><path d=\"M3.8 7.2 12 13l8.2-5.8\"/></svg>jxie2@caltech.edu<small>'+esc(say('email'))+'</small></a></li>'+'<li><a href="https://github.com/jiahuix7" target="_blank" rel="noopener"><svg viewBox=\"0 0 16 16\" aria-hidden=\"true\" class=\"gh\"><path d=\"M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z\"/></svg>github.com/jiahuix7<small>GitHub</small></a></li>'+'</ul><div class="row">'+BK()+'</div>')}
 function goBack(){view=null;panel.classList.remove('on');panelOn=false;document.body.classList.remove('open');cv.style.opacity=fab.style.opacity=1}
